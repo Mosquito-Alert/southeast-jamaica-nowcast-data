@@ -1,0 +1,53 @@
+{
+  "region": "southeast-jamaica",
+  "tier": "T1",
+  "issue_date": "2026-12-29",
+  "asof": "2026-12-22",
+  "started": "2026-12-29 16:07:16",
+  "inputs": {
+    "weather": "2026-12-22",
+    "smart_traps": "2026-12-22",
+    "mosquito_alert_reports": "2026-12-28"
+  },
+  "weather": {
+    "source": "ERA5-Land (Copernicus Climate Data Store, point time series): 2 m temperature and dewpoint, 10 m wind; ECMWF IFS (Open-Meteo) for the provisional days and the hours",
+    "points": [
+      {
+        "latitude": 18,
+        "longitude": -77
+      },
+      {
+        "latitude": 18,
+        "longitude": -76.9
+      }
+    ],
+    "cells": null,
+    "last_hour_utc": "2026-12-23 23:00",
+    "correction": {
+      "first_day": "2026-12-10",
+      "last_day": "2026-12-23"
+    },
+    "forecast_overlap": {
+      "hours": 48,
+      "t": 0,
+      "d": 0,
+      "w": 0
+    }
+  },
+  "devices": 1,
+  "model": {
+    "type": "weather_only",
+    "source": null,
+    "trap_hours": 623,
+    "devices": 1,
+    "nb_size": 3.44428735480954,
+    "fixed": {
+      "(Intercept)": -0.6803,
+      "wind_z": 0.08205,
+      "rh_dm_z": 0.2309
+    }
+  },
+  "new_dates": ["2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-01", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-08", "2026-12-09", "2026-12-10", "2026-12-11", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22"],
+  "draws": 200,
+  "notes": ["new days: weather beyond the range of the fit held at its edge (the day's humidity on 29 Nov; wind on 14 Dec, 19 Dec, 20 Dec)", "provisional days: weather beyond the range of the fit held at its edge (the day's humidity on 25 Dec, 26 Dec; temperature on 25 Dec, 26 Dec, 29 Dec; wind on 24 Dec)", "hourly forecast: weather beyond the range of the fit held at its edge (the day's humidity on 01 Jan; temperature on 29 Dec, 30 Dec, 02 Jan, 03 Jan, 04 Jan)"]
+}
