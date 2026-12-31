@@ -11,7 +11,7 @@ updated every morning. The site's own code is in
 preview: it is still being built, and the files below may change.
 
 The estimates adapt the smart-trap model of the article *Nowcasting, Hindcasting, and Forecasting Urban Vector
-Mosquitoes for Public Health Decision-Making* (Palmer et al., submitted), developed for Barcelona, to one trap with
+Mosquitoes for Public Health Decision-Making* (Palmer et al., [preprint](https://doi.org/10.64898/2026.12.19.775505)), developed for Barcelona, to one trap with
 weeks of counts. The trap has run since November 2026 in the parishes of St. Andrew and St. Catherine, in collaboration
 with the University of the West Indies. Every morning the model is fitted again to all its hours since 27 November 2026,
 each with the weather of the place where the trap was (ERA5-Land's hourly record); its few counts from before that day
@@ -73,7 +73,7 @@ Jamaica's administrative boundaries of the Social Development Commission, publis
 ## How to cite
 
 Palmer JRB, Eritja R, Sanpera-Calbet I, Montalvo T, Encarnação J, Michaelakis A, Molina I, Bartumeus F.
-Nowcasting, Hindcasting, and Forecasting Urban Vector Mosquitoes for Public Health Decision-Making. Submitted.
+Nowcasting, Hindcasting, and Forecasting Urban Vector Mosquitoes for Public Health Decision-Making. Preprint, bioRxiv: [doi:10.64898/2026.12.19.775505](https://doi.org/10.64898/2026.12.19.775505).
 Code: [doi:10.5281/zenodo.24609858](https://doi.org/10.5281/zenodo.24609858).
 
 ## Funding
