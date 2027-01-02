@@ -2,85 +2,85 @@
   "region": "southeast-jamaica",
   "tier": "T1",
   "measures": ["smart_trap_catch"],
-  "issue_date": "2027-01-01",
-  "last_day": "2026-12-24",
+  "issue_date": "2027-01-02",
+  "last_day": "2026-12-25",
   "years": [2026],
   "inputs": {
-    "weather": "2026-12-24",
+    "weather": "2026-12-25",
     "smart_traps": "2026-12-24",
-    "mosquito_alert_reports": "2026-12-31"
+    "mosquito_alert_reports": "2027-01-01"
   },
   "city": {
-    "date": "2027-01-01",
-    "smart_trap_catch_mean": 13.88,
-    "smart_trap_catch_q05": 11.83,
-    "smart_trap_catch_q95": 16.01
+    "date": "2027-01-02",
+    "smart_trap_catch_mean": 9.164,
+    "smart_trap_catch_q05": 7.348,
+    "smart_trap_catch_q95": 11.68
   },
   "provisional": {
-    "first_day": "2026-12-25",
-    "last_day": "2027-01-01",
+    "first_day": "2026-12-26",
+    "last_day": "2027-01-02",
     "days": 8,
     "weather": "ECMWF IFS (Open-Meteo), corrected towards the weather record"
   },
   "hourly": {
-    "first_hour_utc": "2027-01-01T05:00Z",
-    "last_hour_utc": "2027-01-08T04:00Z",
+    "first_hour_utc": "2027-01-02T05:00Z",
+    "last_hour_utc": "2027-01-09T04:00Z",
     "days": [
-      {
-        "date": "2027-01-01",
-        "sunrise_utc": "2027-01-01T11:39Z",
-        "sunset_utc": "2027-01-01T22:43Z",
-        "smart_trap_catch_mean": 13.88,
-        "smart_trap_catch_q05": 11.83,
-        "smart_trap_catch_q95": 16.01
-      },
       {
         "date": "2027-01-02",
         "sunrise_utc": "2027-01-02T11:39Z",
         "sunset_utc": "2027-01-02T22:44Z",
-        "smart_trap_catch_mean": 9.505,
-        "smart_trap_catch_q05": 7.736,
-        "smart_trap_catch_q95": 12.12
+        "smart_trap_catch_mean": 9.164,
+        "smart_trap_catch_q05": 7.348,
+        "smart_trap_catch_q95": 11.68
       },
       {
         "date": "2027-01-03",
         "sunrise_utc": "2027-01-03T11:40Z",
         "sunset_utc": "2027-01-03T22:45Z",
-        "smart_trap_catch_mean": 7.599,
-        "smart_trap_catch_q05": 5.558,
-        "smart_trap_catch_q95": 10.87
+        "smart_trap_catch_mean": 8.549,
+        "smart_trap_catch_q05": 6.65,
+        "smart_trap_catch_q95": 11.27
       },
       {
         "date": "2027-01-04",
         "sunrise_utc": "2027-01-04T11:40Z",
         "sunset_utc": "2027-01-04T22:45Z",
-        "smart_trap_catch_mean": 7.992,
-        "smart_trap_catch_q05": 5.894,
-        "smart_trap_catch_q95": 10.92
+        "smart_trap_catch_mean": 8.106,
+        "smart_trap_catch_q05": 6.228,
+        "smart_trap_catch_q95": 11.2
       },
       {
         "date": "2027-01-05",
         "sunrise_utc": "2027-01-05T11:40Z",
         "sunset_utc": "2027-01-05T22:46Z",
-        "smart_trap_catch_mean": 8.263,
-        "smart_trap_catch_q05": 6.294,
-        "smart_trap_catch_q95": 11.11
+        "smart_trap_catch_mean": 9.058,
+        "smart_trap_catch_q05": 7.208,
+        "smart_trap_catch_q95": 11.48
       },
       {
         "date": "2027-01-06",
         "sunrise_utc": "2027-01-06T11:41Z",
         "sunset_utc": "2027-01-06T22:46Z",
-        "smart_trap_catch_mean": 6.963,
-        "smart_trap_catch_q05": 4.978,
-        "smart_trap_catch_q95": 10.3
+        "smart_trap_catch_mean": 7.212,
+        "smart_trap_catch_q05": 5.266,
+        "smart_trap_catch_q95": 10.38
       },
       {
         "date": "2027-01-07",
         "sunrise_utc": "2027-01-07T11:41Z",
         "sunset_utc": "2027-01-07T22:47Z",
-        "smart_trap_catch_mean": 6.319,
-        "smart_trap_catch_q05": 4.426,
-        "smart_trap_catch_q95": 9.539
+        "smart_trap_catch_mean": 7.531,
+        "smart_trap_catch_q05": 5.645,
+        "smart_trap_catch_q95": 10.85
+      },
+      {
+        "date": "2027-01-08",
+        "sunrise_utc": "2027-01-08T11:41Z",
+        "sunset_utc": "2027-01-08T22:48Z",
+        "smart_trap_catch_mean": 6.086,
+        "smart_trap_catch_q05": 4.237,
+        "smart_trap_catch_q95": 9.892
       }
     ],
     "measure": "expected catch of one smart trap per hour"
